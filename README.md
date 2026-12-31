@@ -15,5 +15,4 @@ their phones with almost the same price and quantity...
 
 The whole code, visualizations and findings are in the very bottom of the code: 
 File of the analysis: *https://github.com/Yehor4536/Hinta.fi-scraping-and-analysis.../blob/main/Hinta_analysis.VC32.ipynb*; 
-File of the scraping: **.
-----------------------------------------------------------------------------------------------------------------------------------------------
+File of the scraping: *https://github.com/Yehor4536/Hinta.fi-scraping-and-analysis.../blob/main/Scraping_Hinta.VC31.py*.
